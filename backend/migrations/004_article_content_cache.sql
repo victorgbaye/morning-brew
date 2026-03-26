@@ -1,0 +1,2 @@
+ALTER TABLE articles ADD COLUMN IF NOT EXISTS cleaned_summary TEXT DEFAULT '';
+ALTER TABLE articles ADD COLUMN IF NOT EXISTS cleaned_content TEXT DEFAULT '';

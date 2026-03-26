@@ -1,0 +1,32 @@
+# Env
+.env
+.env.local
+.env.*.local
+
+# Backend
+backend/bin/
+backend/tmp/
+
+# Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/.env
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+web/.env
+web/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/

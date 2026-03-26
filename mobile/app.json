@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Morning Brief",
+    "slug": "morning-brief",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f0f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.morningbrief.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Morning Brief uses your microphone to let you ask questions about the news."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0f0f"
+      },
+      "package": "com.morningbrief.app",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Morning Brief uses your microphone to let you ask questions about the news."
+        }
+      ]
+    ],
+    "scheme": "morningbrief",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
